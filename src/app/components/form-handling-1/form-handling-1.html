@@ -1,0 +1,16 @@
+    <form action=""  #userForm="ngForm" (ngSubmit)="onSubmit(userForm)">
+
+    <label for="">Enter Email</label>
+    <input type="email" name="email" [(ngModel)]="user.email" required="">
+
+    <br>
+
+    <label for="">Enter Password</label>
+    <input type="password" name="password" [(ngModel)]="user.password" required="">
+
+    <br>
+    
+    <input type="submit">
+
+</form>
+
